@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front-End Development Path: Zero to Hero</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Front-End Development Path: Zero to Hero</h1>
+        <p>Certified Track by IEEE - Zagazig University Branch</p>
+    </header>
+    <hr>
+
+    <!-- Video Introduction Section -->
+    <section>
+        <h3>Course Introduction Video</h3>
+        <video controls width="500" poster="course-cover.jpg">
+            <source src="intro-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p>In this course, you will learn how to build professional websites using the latest technologies.</p>
+    </section>
+
+   
+    <section>
+        <h3>Course Syllabus (Study Plan)</h3>
+        <table border="1" cellpadding="10" cellspacing="0" width="80%">
+            <thead>
+                <tr bgcolor="#f2f2f2">
+                    <th>Module No.</th>
+                    <th>Lesson Title</th>
+                    <th>Duration</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td align="center">1</td>
+                    <td>HTML Fundamentals</td>
+                    <td>3 Hours</td>
+                </tr>
+                <tr>
+                    <td align="center">2</td>
+                    <td>Styling with CSS</td>
+                    <td>5 Hours</td>
+                </tr>
+                <tr>
+                    <td align="center">3</td>
+                    <td>JavaScript Basics</td>
+                    <td>8 Hours</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    
+    <section>
+        <h3>Listen to Advice from the Track Lead</h3>
+        <audio controls>
+            <source src="lead-advice.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+    <hr>
+
+ 
+    <section>
+        <h3>Register Now to Join the Course</h3>
+        <form action="submit_registration.py" method="post">
+            <fieldset>
+                <legend>Student Personal Information</legend>
+                
+                <p>
+                    <label for="full-name">Full Name:</label><br>
+                    <input type="text" id="full-name" name="fullname" placeholder="Enter your full name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </p>
+
+                <p>
+                    <label for="level">Current Coding Level:</label><br>
+                    <input type="range" id="level" name="coding_level" min="0" max="100" step="10">
+                </p>
+
+                <p>
+                    <label for="start-date">Preferred Start Date:</label><br>
+                    <input type="date" id="start-date" name="start_date">
+                </p>
+
+                <p>
+                    <label for="theme">Preferred Certificate Theme Color:</label><br>
+                    <input type="color" id="theme" name="cert_color" value="#000000">
+                </p>
+
+                <p>
+                    <input type="submit" value="Confirm Enrollment">
+                    <input type="reset" value="Clear Form">
+                </p>
+            </fieldset>
+        </form>
+    </section>
+
+    <footer>
+        <p><small>All Rights Reserved &copy; 2026 - IEEE Front-End Track</small></p>
+    </footer>
+
+</body>
+</html>

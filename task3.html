@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تحدي النموذج - Elzero</title>
+</head>
+<body>
+
+    
+    <form action="test.py" method="get">
+
+        
+        <div>
+            <label for="user">Username</label>
+            <br>
+            <input type="text" id="user" name="username" placeholder="اكتب اسم المستخدم هنا" required>
+        </div>
+        <hr>
+
+        
+        <div>
+            <label for="pass">Password</label>
+            <br>
+            <input type="password" id="pass" name="password" placeholder="اكتب كلمة مرور قوية">
+        </div>
+        <hr>
+
+       
+        <div>
+            <label for="mobile">Mobile</label>
+            <br>
+            <input type="tel" id="mobile" name="mobile" 
+                   placeholder="+20 (100) 123-4567" 
+                   pattern="\+?\d{2,3}\s?\(?\d{3}\)?\s?\d{3}-?\d{4}">
+        </div>
+        <hr>
+
+        
+        <div>
+            <label for="mail">Email</label>
+            <br>
+            <input type="email" id="mail" name="email" placeholder="example@domain.com" required>
+        </div>
+        <hr>
+
+       
+        <div>
+            <label for="subj">Subject</label>
+            <br>
+            <input type="text" id="subj" name="subject" placeholder="موضوع الرسالة">
+        </div>
+        <hr>
+
+        
+        <input type="hidden" name="user_id" value="12345">
+
+        
+        <input type="reset" value="Empty Form">
+        <input type="submit" value="Send Data">
+
+    </form>
+
+</body>
+</html>
